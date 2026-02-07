@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Canasta Básica Comunitaria: alimentos accesibles y economía local para nuestras comunidades.">
+  <title>Canasta Básica Comunitaria</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts - tipografía sin serifas, legible -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- SKIP LINK - Accesibilidad: permite saltar al contenido principal con teclado -->
+  <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- HEADER / NAVEGACIÓN -->
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="Canasta Básica Comunitaria - Inicio">
+        <span class="logo-icon" aria-hidden="true">🌽</span>
+        <span class="logo-text">Canasta Comunitaria</span>
+      </a>
+      <nav role="navigation" aria-label="Menú principal">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+        <ul id="menu-principal" class="nav-list" role="menubar">
+          <li role="none"><a href="#inicio" role="menuitem">Inicio</a></li>
+          <li role="none"><a href="#quienes-somos" role="menuitem">¿Quiénes somos?</a></li>
+          <li role="none"><a href="#nuestra-canasta" role="menuitem">Nuestra canasta</a></li>
+          <li role="none"><a href="#productores" role="menuitem">Productores</a></li>
+          <li role="none"><a href="#como-funciona" role="menuitem">Cómo funciona</a></li>
+          <li role="none"><a href="#contacto" role="menuitem">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="contenido-principal">
+
+    <!-- SECCIÓN: INICIO / HERO -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="container hero-content">
+        <h1 id="hero-titulo">Canasta Básica Comunitaria</h1>
+        <p class="hero-subtitulo">Alimentos accesibles y economía local para nuestras comunidades</p>
+        <p class="hero-descripcion">
+          Conectamos a productores locales con familias que necesitan alimentos de calidad a precio justo.
+          Un modelo de negocio inclusivo que fortalece la economía de nuestras comunidades.
+        </p>
+        <div class="hero-acciones">
+          <a href="#como-funciona" class="btn btn-primario">¿Cómo funciona?</a>
+          <a href="#contacto" class="btn btn-secundario">Contáctanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: ¿QUIÉNES SOMOS? -->
+    <section id="quienes-somos" class="seccion" aria-labelledby="titulo-quienes">
+      <div class="container">
+        <h2 id="titulo-quienes">¿Quiénes somos?</h2>
+        <div class="dos-columnas">
+          <div class="columna-texto">
+            <p>
+              Somos una iniciativa comunitaria que nace de la necesidad de garantizar el acceso a alimentos
+              básicos de calidad para todas las familias de nuestra región.
+            </p>
+            <p>
+              Nuestro modelo de negocio inclusivo conecta directamente a productores locales con
+              consumidores, eliminando intermediarios y asegurando precios justos. Valoramos los saberes
+              ancestrales de nuestras comunidades y su forma de cultivar la tierra.
+            </p>
+            <ul class="lista-valores" aria-label="Nuestros valores">
+              <li>
+                <span class="icono" aria-hidden="true">🤝</span>
+                <span><strong>Inclusión:</strong> Todos tienen acceso a alimentos de calidad</span>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true">🌱</span>
+                <span><strong>Sustentabilidad:</strong> Apoyamos la producción local</span>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true">💰</span>
+                <span><strong>Precio justo:</strong> Sin intermediarios innecesarios</span>
+              </li>
+              <li>
+                <span class="icono" aria-hidden="true">🏘️</span>
+                <span><strong>Comunidad:</strong> Fortalecemos la economía local</span>
+              </li>
+            </ul>
+          </div>
+          <div class="columna-imagen">
+            <div class="imagen-placeholder" role="img" aria-label="Familias de la comunidad trabajando juntas en la cosecha">
+              <span aria-hidden="true">🏡🌽👨‍🌾👩‍🌾</span>
+              <p>Nuestra comunidad trabajando junta</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: NUESTRA CANASTA -->
+    <section id="nuestra-canasta" class="seccion seccion-alt" aria-labelledby="titulo-canasta">
+      <div class="container">
+        <h2 id="titulo-canasta">Nuestra canasta</h2>
+        <p class="seccion-intro">
+          Ofrecemos canastas con productos cultivados localmente.
+          Cada canasta incluye alimentos frescos de la milpa y la región.
+        </p>
+        <div class="grid-productos">
+          <article class="tarjeta-producto" aria-label="Canasta Familiar">
+            <div class="tarjeta-icono" aria-hidden="true">🧺</div>
+            <h3>Canasta Familiar</h3>
+            <p>Maíz, frijol, calabaza, chile, verduras de la región y café para una familia de 4 personas durante una semana.</p>
+            <p class="precio">Precio justo desde <strong>$150 MXN</strong></p>
+          </article>
+          <article class="tarjeta-producto" aria-label="Canasta Individual">
+            <div class="tarjeta-icono" aria-hidden="true">🌽</div>
+            <h3>Canasta Individual</h3>
+            <p>Tortillas de maíz criollo, frijol, verduras y frutas frescas. Ideal para adultos mayores o personas que viven solas.</p>
+            <p class="precio">Precio justo desde <strong>$80 MXN</strong></p>
+          </article>
+          <article class="tarjeta-producto" aria-label="Canasta de la Milpa">
+            <div class="tarjeta-icono" aria-hidden="true">🌶️</div>
+            <h3>Canasta de la Milpa</h3>
+            <p>Productos de temporada de la milpa tradicional: elotes, chayotes, quelites, hierbas aromáticas y miel de la región.</p>
+            <p class="precio">Precio justo desde <strong>$120 MXN</strong></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: PRODUCTORES Y COMUNIDAD -->
+    <section id="productores" class="seccion" aria-labelledby="titulo-productores">
+      <div class="container">
+        <h2 id="titulo-productores">Productores y comunidad</h2>
+        <p class="seccion-intro">
+          Trabajamos directamente con familias productoras de nuestra región.
+          Cada compra fortalece la economía y las tradiciones de nuestras comunidades.
+        </p>
+        <div class="grid-productores">
+          <article class="tarjeta-productor" aria-label="Milperos de Chamula">
+            <div class="productor-avatar" role="img" aria-label="Milperos de Chamula">
+              <span aria-hidden="true">👨‍🌾</span>
+            </div>
+            <h3>Milperos</h3>
+            <p>Familias que cultivan maíz criollo, frijol y calabaza con técnicas ancestrales de la milpa.</p>
+          </article>
+          <article class="tarjeta-productor" aria-label="Floricultores de Zinacantán">
+            <div class="productor-avatar" role="img" aria-label="Floricultores de Zinacantán">
+              <span aria-hidden="true">👩‍🌾</span>
+            </div>
+            <h3>Floricultores</h3>
+            <p>Productores que además de flores cultivan hortalizas y verduras en invernaderos comunitarios.</p>
+          </article>
+          <article class="tarjeta-productor" aria-label="Cafeticultores de Los Altos">
+            <div class="productor-avatar" role="img" aria-label="Cafeticultores de Los Altos">
+              <span aria-hidden="true">🧑‍🌾</span>
+            </div>
+            <h3>Cafeticultores</h3>
+            <p>Cooperativas de la región que producen café de altura orgánico, miel y productos de la tierra.</p>
+          </article>
+        </div>
+        <div class="impacto-numeros" aria-label="Nuestro impacto en números">
+          <div class="numero-item">
+            <span class="numero-grande">50+</span>
+            <span class="numero-label">Familias productoras</span>
+          </div>
+          <div class="numero-item">
+            <span class="numero-grande">200+</span>
+            <span class="numero-label">Familias beneficiadas</span>
+          </div>
+          <div class="numero-item">
+            <span class="numero-grande">15</span>
+            <span class="numero-label">Comunidades participantes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CÓMO FUNCIONA -->
+    <section id="como-funciona" class="seccion seccion-alt" aria-labelledby="titulo-funciona">
+      <div class="container">
+        <h2 id="titulo-funciona">¿Cómo funciona?</h2>
+        <p class="seccion-intro">
+          Nuestro proceso es sencillo y transparente. Así es como llevamos alimentos
+          de la milpa a tu mesa:
+        </p>
+        <ol class="pasos-lista" aria-label="Pasos del proceso">
+          <li class="paso">
+            <div class="paso-numero" aria-hidden="true">1</div>
+            <div class="paso-contenido">
+              <h3>Producción local</h3>
+              <p>Los productores de la comunidad cultivan y cosechan alimentos frescos usando métodos ancestrales de la milpa.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <div class="paso-numero" aria-hidden="true">2</div>
+            <div class="paso-contenido">
+              <h3>Empaque comunitario</h3>
+              <p>Los productos se seleccionan, limpian y empacan en centros comunitarios, generando empleo local.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <div class="paso-numero" aria-hidden="true">3</div>
+            <div class="paso-contenido">
+              <h3>Distribución directa</h3>
+              <p>Las canastas se distribuyen directamente a las familias, sin intermediarios que encarezcan el producto.</p>
+            </div>
+          </li>
+          <li class="paso">
+            <div class="paso-numero" aria-hidden="true">4</div>
+            <div class="paso-contenido">
+              <h3>Venta a precio justo</h3>
+              <p>Las familias reciben alimentos de calidad a un precio accesible, y los productores obtienen una ganancia justa por su trabajo.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: CONTACTO -->
+    <section id="contacto" class="seccion" aria-labelledby="titulo-contacto">
+      <div class="container">
+        <h2 id="titulo-contacto">Contacto</h2>
+        <p class="seccion-intro">
+          ¿Quieres participar como productor, voluntario o beneficiario?
+          Escríbenos y te responderemos lo antes posible.
+        </p>
+        <div class="contacto-grid">
+          <form class="formulario" action="#" method="post" novalidate aria-label="Formulario de contacto">
+            <div class="campo">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" required autocomplete="name"
+                     aria-required="true" placeholder="Escribe tu nombre">
+            </div>
+            <div class="campo">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" required autocomplete="email"
+                     aria-required="true" placeholder="tucorreo@ejemplo.com">
+            </div>
+            <div class="campo">
+              <label for="telefono">Teléfono (opcional)</label>
+              <input type="tel" id="telefono" name="telefono" autocomplete="tel"
+                     placeholder="10 dígitos">
+            </div>
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required
+                        aria-required="true" placeholder="¿En qué podemos ayudarte?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primario btn-enviar">Enviar mensaje</button>
+          </form>
+          <div class="contacto-info">
+            <div class="info-item">
+              <span class="icono" aria-hidden="true">📍</span>
+              <div>
+                <strong>Ubicación</strong>
+                <p>San Juan Chamula y Zinacantán, Los Altos de Chiapas, México</p>
+                <p><a href="https://www.google.com/maps/place/San+Juan+Chamula,+Chis./@16.7891,-92.6917,13z" target="_blank" rel="noopener noreferrer">Ver en Google Maps ↗</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="icono" aria-hidden="true">📞</span>
+              <div>
+                <strong>Teléfono</strong>
+                <p><a href="tel:+525500000000">+52 55 0000 0000</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="icono" aria-hidden="true">✉️</span>
+              <div>
+                <strong>Correo</strong>
+                <p><a href="mailto:contacto@canastacomunitaria.org">contacto@canastacomunitaria.org</a></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="icono" aria-hidden="true">🕐</span>
+              <div>
+                <strong>Horario</strong>
+                <p>Lunes a viernes: 9:00 - 17:00</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Canasta Básica Comunitaria. Todos los derechos reservados.</p>
+      <p>Un modelo de negocio inclusivo para el bienestar de nuestras comunidades.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
